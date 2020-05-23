@@ -42,5 +42,19 @@ do {
 So here you can see it loops until a certain condition is false. Which, in this scenario, is if the value totVijf < 5 the functions stops. Which creates a counter until 5.
 
 ## While statement
+A while statement executes its statements as long as a specified condition evaluates to true. A while statement looks as follows:
 
-
+```js
+let n = 0;
+while (n < 5) { 
+// goig to loop until the n is less than 5
+  n++;
+  console.log(n)
+// outcome: 1
+// outcome: 2
+// outcome: 3
+// outcome: 4
+// outcome: 5
+}
+```
+So the loop will go on going untill the n < 5 and is true so it stops.
