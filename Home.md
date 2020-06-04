@@ -5,4 +5,4 @@ My name is Parvin Bungenberg de Jong. I am a student at the Hogeschool van Amste
 If you are interested in any of this feel free to look around.
 You can find all research, project and other stuff on the sidebar ----->
 
-P.S. if you want to see my Back-end project click [here](https://github.com/ParvinBDJ/Dating-App/tree/master)
+P.S. if you want to see my project click [here](https://github.com/ParvinBDJ/Dating-App/tree/master)
