@@ -1,5 +1,6 @@
 ### Project Tech
 
+- [Progressive Enhancement](https://github.com/ParvinBDJ/Dating-App/wiki/Desk-Research-Progressive-Enhancement)
 - [Benchmark Research](https://github.com/ParvinBDJ/Dating-App/wiki/Benchmark)
 - [Style Guide](https://github.com/ParvinBDJ/Dating-App/wiki/Style-Guide)
 - [Job Story + Wireflow](https://github.com/ParvinBDJ/Dating-App/wiki/Job-Story---Wireflow)
