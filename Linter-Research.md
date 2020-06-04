@@ -38,6 +38,14 @@ Stylelint is a linter which, according to themselves, is: A mighty, modern linte
 
 #### [editorconfig](https://editorconfig.org)
 
+EditorConfig helps you keep a consistent code style so you can work together with other programmers. Just like ESLint. This linter can also read styles and define them which is very nice. Only this linter isn't used that much. From what I read it is nice though
+
+
+### What kind of linter do I use?
+
+_My choice:_ **ESLint**
+I choose for ESLint because of the good linter templates and I was happy using it because my code looked cleaner. I would also recommend ESLint & Prettier to beginners because they help you go through everything.  
+
 ## Sources
 - https://blog.logrocket.com/four-options-to-help-you-get-started-linting-your-javascript-b4b829828648/
 - https://medium.com/the-node-js-collection/why-and-how-to-use-eslint-in-your-project-742d0bc61ed7
