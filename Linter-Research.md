@@ -47,9 +47,10 @@ _My choice:_ **ESLint**
 I choose for ESLint because of the good linter templates and I was happy using it because my code looked cleaner. I would also recommend ESLint & Prettier to beginners because they help you go through everything.  
 
 ## Sources
-- https://blog.logrocket.com/four-options-to-help-you-get-started-linting-your-javascript-b4b829828648/
-- https://medium.com/the-node-js-collection/why-and-how-to-use-eslint-in-your-project-742d0bc61ed7
-- https://eslint.org
-- https://prettier.io
-- https://stylelint.io
-- https://editorconfig.org
+- 4 options to help you get started linting your JavaScript. (2020, 28 mei). Geraadpleegd op 4 juni 2020, van https://blog.logrocket.com/four-options-to-help-you-get-started-linting-your-javascript-b4b829828648/
+- N. (2018, 16 juni). Why (and how) to use eslint in your project. Geraadpleegd op 4 juni 2020, van https://medium.com/the-node-js-collection/why-and-how-to-use-eslint-in-your-project-742d0bc61ed7
+- Homepage ESLINT. (z.d.). Geraadpleegd op 4 juni 2020, van https://eslint.org
+- Prettier · Opinionated Code Formatter. (z.d.). Geraadpleegd op 4 juni 2020, van https://prettier.io
+- A mighty, modern style linter · stylelint. (z.d.). Geraadpleegd op 4 juni 2020, van https://stylelint.io
+- EditorConfig Team. (z.d.). EditorConfig. Geraadpleegd op 4 juni 2020, van https://editorconfig.org
+- Facebook Developers. (2017, 16 maart). ⚡️ - James Long - A Prettier Printer (plus bonus clip!) - React Conf 2017. Geraadpleegd op 4 juni 2020, van https://www.youtube.com/watch?v=hkfBvpEfWdA
