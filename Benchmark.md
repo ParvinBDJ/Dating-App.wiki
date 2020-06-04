@@ -113,3 +113,12 @@ Design Patterns:
 - Trying to look 'dirty' (obviously, because it's a site for cheating on your partner)
 - Only focused on men
 
+
+## Sources
+- Online Dating – Gratis Daten – Ontmoet Singles | HappyPancake. (z.d.). Geraadpleegd op 4 juni 2020, van https://www.happypancake.nl
+- Tinder | Match. Chat. Date. (z.d.). Geraadpleegd op 4 juni 2020, van https://tinder.com
+- Find the people you’ve crossed paths with. (z.d.). Geraadpleegd op 4 juni 2020, van https://www.happn.com/en/
+- IMDB - Internet Movie DataBase. (z.d.). Geraadpleegd op 4 juni 2020, van http://imdb.com
+- Vind de liefde van je leven. Online dating bij datingsite Parship.nl. (z.d.). Geraadpleegd op 4 juni 2020, van https://www.parship.nl
+- World’s #1 Dating Site for Married and Attached | VictoriaMilan. (z.d.). Geraadpleegd op 4 juni 2020, van https://www.victoriamilan.com
+
