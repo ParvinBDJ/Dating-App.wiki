@@ -7,4 +7,4 @@
 - [Static Site](https://github.com/ParvinBDJ/Dating-App/tree/master/project-tech/Dating%20app)
 - [Linter Research](https://github.com/ParvinBDJ/Dating-App/wiki/Linter-Research)
 - [Extensions](https://github.com/ParvinBDJ/Dating-App/wiki/Extensions)
-- [Requirement List](https://github.com/ParvinBDJ/Dating-App/wiki/Requirement-List)
+- [Requirement List & MoSCoW](https://github.com/ParvinBDJ/Dating-App/wiki/Requirement-List-&-MoSCoW)
