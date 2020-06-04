@@ -10,10 +10,12 @@ First let's start out with a list of the extensions I have got on my VSCode:
 ### Prettier
 As talked about in the [linter](https://github.com/ParvinBDJ/Dating-App/wiki/Linter-Research) wiki: Prettier is an opinionated code formatter. It helps you write in a certain kind of style. It changes the code if you save it so it looks the way prettier wants. It makes difficult code look easier because it organizes everything in a certain way that looks easier. This tool can also be used with another code linter like ESLint. Because you don't have a lot of options but the options that are there are very good. Example:
 
-Before   
+Before
+
 <img width="423" alt="Schermafbeelding 2020-06-04 om 14 44 51" src="https://user-images.githubusercontent.com/55492595/83758223-ff1fa280-a671-11ea-9872-6f9792cb1042.png">
 
 After
+
 <img width="426" alt="Schermafbeelding 2020-06-04 om 14 44 56" src="https://user-images.githubusercontent.com/55492595/83758228-0050cf80-a672-11ea-8110-24fbcd821f57.png">
 
 
