@@ -14,24 +14,24 @@ Below you will find the Requirements list.
 
 #### Must have:
 
-Login with Nickname
-Movie Choices with the nickname
-A page where you can see your movie choices
-Likable movies to choose from
+- Login with Nickname
+- Movie Choices with the nickname
+- A page where you can see your movie choices
+- Likable movies to choose from
 
 #### Should have:
 
-Delete your account
-Log out of your current session
-A users page where you can see the users
+- Delete your account
+- Log out of your current session
+- A users page where you can see the users
 
 #### Could have:
 
-Show users who like the same movies as you do
-Change your movie choices
-Add your own movie
+- Show users who like the same movies as you do
+- Change your movie choices
+- Add your own movie
 
 #### Won't have:
 
-A real website which is online and fully works
-A chat function so people can chat
+- A real website which is online and fully works
+- A chat function so people can chat
