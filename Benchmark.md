@@ -1,6 +1,13 @@
 # Benchmark Research
 
-_I am going to research different kinds of dating apps. I will to this so I can look what kind of dating app I want to create. I will research a couple of apps and write down what I found about them on the internet._
+I am going to research different kinds of dating apps. I will to this so I can look what kind of dating app I want to create. I will research a the following apps/websites:
+
+1. [Happy Pancake](https://www.happypancake.nl)
+2. [Tinder](https://tinder.com)
+3. [Happn](https://www.happn.com)
+4. [IMDB](http://imdb.com)
+5. [Parship](https://www.parship.nl)
+6. [Victoria Milan](https://www.victoriamilan.com)
 
 ### Happy Pancake
 ![Logo Happy Pancake](https://www.gratisdatingtips.nl/wp-content/uploads/2019/07/happypancake.png)
@@ -14,12 +21,16 @@ This app is for:
 - you can heavily filter the options you want to see so you won't have to swipe right all the time
 - Looks like a lot of dating apps
 
+Design Patterns:
+- You can filter on what preferences you have in someone when finding a partner instead of swiping.
+- They market a lot with that it's free to use. Quote: 'finding love shouldn't cost money'.
+
 
 
 ### Tinder
 ![Logo Tinder](https://punt.avans.nl/wp-content/uploads/2017/10/tinder-logo.jpg)
 
-Tinder is a very fast past app. It’s famous for it’s swiping feature where you can swipe left if you like someone and right if you don’t.
+Tinder is a very fast past app. It's widely used by young to old but it's marketing is mostly focused on the younger ones (see website [tinder](https://tinder.com)). It’s famous for it’s swiping feature where you can swipe left if you like someone and right if you don’t.
 
 This app is for:
 - people who are bored
@@ -28,6 +39,11 @@ This app is for:
 - It’s very popular so you can like lots of people
 - People don’t tend to take this app too seriously. I think that it because it is so easy to swipe right or left.
 
+Design Patterns:
+- Swiping left and right if you like someone. It's like going through a set of cards
+- Very fast app which is focused a lot on looks
+- App looks very clean and simple like all the apps these days
+- Doesn't really focus on anything but looks
 
 
 ### Happn
@@ -36,19 +52,35 @@ This app is for:
 Happn is a new dating app like tinder. The difference is that Happn follows your location and spots if you walked by people who have Happn too.  It then lets you choose if you want to like or not like.
 
 This app is for:
-- pretty serious relationships (as read in reviews)
-- for all orientations
-- people who don’t mind their location tracked
-- it's free to use
+- Pretty serious relationships (as read in reviews)
+- For all orientations
+- People who don’t mind their location tracked
+- It's free to use
+
+Design Patterns:
+- Swiping up and down , not left and right like in Tinder, is the way Happn wants to exclude themself from the others
+- Marketing focused on young people
+- The app is focused on looks just like Tinder
+- Doesn't really focus on anything but looks
 
 
 
 ### Internet Movie DataBase 
 ![Logo IMDB](https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/IMDB_Logo_2016.svg/400px-IMDB_Logo_2016.svg.png)
 
-IMDB is a website where you can look for different kinds of movies and store them in your account. Whenever you find a movie that you like you can look for people who like the same movie and check them out. 
+IMDB is a website where you can look for different kinds of movies and store them in your account. Whenever you find a movie that you like you can look for people who like the same movie and check them out. This is sort of the idea for my dating app because your favorite movie can really tell something about a person.
 
 This concept of liking a movie and with that connection you to people is what I want to do with my dating app. That’s why this isn’t a dating app but an app for  movies
+
+This app is for:
+- Liking movies 
+- Storing movies 
+- Reading the lates news about movies
+- Reading what other people like about movies
+
+Design Patterns:
+- Liking movies after filtering on what you want
+- Doesn't market
 
 
 ### Parship
@@ -62,6 +94,10 @@ This app is for:
 - focused on smart old people
 - fairly expensive
 
+Design Patters:
+- A lot of red (love).
+- Serious relationship marketing
+
 ### Victoria Milan
 ![Logo Victoria Milan](https://vrouwenstudies.be/wp-content/uploads/2019/08/victoria-milan-review-274x144.jpg)
 
@@ -73,4 +109,7 @@ This app is for:
 - focused stupid old people
 - really expensive
 
+Design Patterns:
+- Trying to look 'dirty' (obviously, because it's a site for cheating on your partner)
+- Only focused on men
 
