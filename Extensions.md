@@ -33,9 +33,10 @@ This is just a personal matter so you agree or disagree but it's just how I like
 
 ### ESLint
 
+ESLint, which is the most used linter, is very easy to use linter which will be used by a lot of starters. This is because it contains some very good linter setups from big companies. The most used being from AirBnB. They have a very good lint setup which is used by a lot of people (including myself) and forces a nice style. If you don't want to use a popular style you can also have ESLint look at your code and look at the way you code and set up the rules like that. Which is a very nice tool if you want to work on someone else's code.
 
 ## Sources
 - Prettier · Opinionated Code Formatter. (z.d.). Geraadpleegd op 4 juni 2020, van https://prettier.io
-- https://www.mongodb.com/blog/post/introducing-mongodb-for-vs-code
-- https://marketplace.visualstudio.com/items?itemName=swiip.sunset-theme
-
+- Introducing MongoDB for VS Code | MongoDB Blog. (2020, 14 mei). Geraadpleegd op 4 juni 2020, van https://www.mongodb.com/blog/post/introducing-mongodb-for-vs-code
+- Sunset Theme - Visual Studio Marketplace. (z.d.). Geraadpleegd op 4 juni 2020, van https://marketplace.visualstudio.com/items?itemName=swiip.sunset-theme
+- Introducing MongoDB for VS Code | MongoDB Blog. (2020, 14 mei). Geraadpleegd op 4 juni 2020, van https://www.mongodb.com/blog/post/introducing-mongodb-for-vs-code
