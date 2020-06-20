@@ -1,12 +1,12 @@
 ### Context
 
-So context... THIS is, in my eyes, a very hard concept to explain. But I will try my very best to explain it as well as I can. Context is kind of like scope, only scope is function-based and context is object-based. This means that scope focuses on the object and scope focuses on the function. 
+So context... THIS is, in my eyes, a very hard concept to explain. But I will try my very best to explain it as well as I can. Context is kind of like scope, only scope is function-based and context is object-based.
 
-So context refers to the object where a function belongs to. When you use the keyword ``this`` you can find out in what context the function is currently in. There are 2 different contexts where ``this`` can be in. 
+So context refers to the object where a function belongs to. When you use the keyword ``this`` you can find out in what context the function is currently in. There are 2 different contexts where an object can be inside. 
 1. Inside the Object
 2. Global (**Mac** = window, **Windows** = global)
 
-**Inside the Object** means that ``this`` is inside of an Object. This looks like ``this``
+**Inside the Object** means that the function is inside of the object. You can check that by using``this``. Now we will see if it works. I put a function inside of an object and in there tried to console log ``this``. Now we should see the object inside of the ``console.log``
 
 ```js
 const objA = {
@@ -19,7 +19,7 @@ const objA = {
 objA.sayName();
 // -> {name: "Parvin", sayName: f}
 ```
-So in here ``this`` is connected to the objA which is why ``this`` console logs the whole object. But you might be thinking "mmmm I still don't understand". Well look, if you were to add another function inside of the object but write it outside of it. Like this:
+So in here ``this`` is connected to the objA which is why ``this`` console logs the whole object. But you might be thinking "mmmm I still don't understand". Well, look, if you were to add another function inside of the object but write it outside of it. Like this:
 
 ```js
 const objA = {
@@ -37,9 +37,9 @@ objA.sayThis();
 // -> {name: "Parvin", sayName: f, sayThis: f}
 ```
 
-This is the same because it is referring to the same object!! This is very important to understand.
+This is the same because it is referring to the same object!! This is very important to understand. 
 
-**Global (window)** means that ``this`` is inside the global window. Let me demonstrate:
+**Global (window)** means that ``this`` is inside the global object. Let me demonstrate:
 ```js
 function sayName(){
   console.log(this)
@@ -48,4 +48,4 @@ function sayName(){
 sayName();
 // window {postMessage: f, blur: f, focus: f,  close: f, frames: Window, ...}
 ```
-Now, this is referring to the window (which is global).
+Now, this is referring to the global object (window). See?
