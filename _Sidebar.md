@@ -12,7 +12,7 @@
 ### Front-end
 
 - [Progressive Enhancement](https://github.com/ParvinBDJ/Dating-App/wiki/Desk-Research-Progressive-Enhancement)
-- [Hoisting]()
+- [Hoisting](https://github.com/ParvinBDJ/Dating-App/wiki/Hoisting.md)
 - [Closure]()
 - [Scope]()
 - [Context]()
