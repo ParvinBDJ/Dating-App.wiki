@@ -49,3 +49,9 @@ sayName();
 // window {postMessage: f, blur: f, focus: f,  close: f, frames: Window, ...}
 ```
 Now, this is referring to the global object (window). See?
+
+## Sources
+- Kevin Chisholm. (2014, 22 oktober). What is the difference between scope and context in javascript. Geraadpleegd op 20 juni 2020, van https://www.youtube.com/watch?v=hDT3IbvH-9I
+- Programming with Mosh. (2018, 15 mei). JavaScript this Keyword. Geraadpleegd op 20 juni 2020, van https://www.youtube.com/watch?v=gvicrj31JOM
+- This. (2020, 2 juni). Geraadpleegd op 20 juni 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+- Gupta, D. (2019, 6 januari). Understanding Javascript ‘this’ keyword (Context). Geraadpleegd op 20 juni 2020, van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
