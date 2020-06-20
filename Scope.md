@@ -1,4 +1,4 @@
-### Scope 
+## Scope 
 
 Today I am going to explain the concept: Scope. A scope is the range of how far something reaches. You have 2 kinds of scopes.
 
