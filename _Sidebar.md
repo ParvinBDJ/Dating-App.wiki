@@ -8,3 +8,11 @@
 - [Linter Research](https://github.com/ParvinBDJ/Dating-App/wiki/Linter-Research)
 - [Extensions](https://github.com/ParvinBDJ/Dating-App/wiki/Extensions)
 - [Requirement List & MoSCoW](https://github.com/ParvinBDJ/Dating-App/wiki/Requirement-List-&-MoSCoW)
+
+### Front-end
+
+- [Progressive Enhancement](https://github.com/ParvinBDJ/Dating-App/wiki/Desk-Research-Progressive-Enhancement)
+- [Hoisting]()
+- [Closure]()
+- [Scope]()
+- [Context]()
