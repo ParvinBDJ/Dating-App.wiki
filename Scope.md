@@ -1,12 +1,13 @@
 ### Scope 
 
-Today I am going to explain the concept: Scope. You have 2 kind of scopes.
+Today I am going to explain the concept: Scope. A scope is the range of how far something reaches. You have 2 kinds of scopes.
+
 1. Local Scope
 2. Global Scope
 
 
 #### Local scope
-Local scope is the scope within of function that won't give his variables to the global scope. Let's say you create a variable within a function (which automatically is local). This variable created within the function can not be used outside of the function (so in the global scope). Let me show you an example:
+Local scope is the scope created when you are within a function, the local scope doesn't give her variables to the global scope. Let's say you create a variable within a function (which automatically is local within the local scope of that particular function). This variable created within the function can not be used outside of the function (so in the global scope). Let me show you an example:
 
 ```js
 function localScope(){
@@ -30,3 +31,9 @@ function localScope(){
   // This works because the local scope can use everything within the global scope
 }
 ```
+
+And it does! Now you should know what a scope is and what kinds of scopes there are.
+
+### Sources
+- Meaning of Scope - NL. (z.d.). Geraadpleegd op 20 juni 2020, van https://www.encyclo.nl/begrip/scope
+- Scope. (2020, 12 februari). Geraadpleegd op 20 juni 2020, van https://developer.mozilla.org/en-US/docs/Glossary/Scope
