@@ -1,10 +1,4 @@
-### Prototypes in JavaScript, Hoisting & Closures
-
-Here I am going to discuss the following concepts:
-- Hoisting
-- Closures
-
-#### Hoisting 
+## Hoisting 
 Hoisting, which literally means something that gets lifted to the top, is a concept that was introduced to Javascript in [ECMAScript 2015](http://www.ecma-international.org/ecma-262/6.0/) and is a way Javascript code is executed. Literally it means that the variables & functions are physically moved to the top, but that is the simple explanation for the hoisting. 
 
 It actually goes like this: before Javascript runs anything it reads through the code, this is called the _compile phase_. Then, when it reads a variable or function, it stores it in its memory. But it still stays on exactly the same place in your code. 
