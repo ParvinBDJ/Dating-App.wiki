@@ -1,4 +1,4 @@
-### Closure
+## Closure
 
 Today I will explain closures. It isn't as hard as you think when you first read it but just go through it a couple of times and you will understand.
 
