@@ -32,11 +32,6 @@ console.log('Hello ' + name);
 
 This will do the same as in the example, because of the compile phase. The code sees the function and puts it in memory. This is why the example above just works.
 
-#### Closures
- 
-
-
 ### Sources
-- http://www.ecma-international.org/ecma-262/6.0/
-- https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
-- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+- EMCA 2015 - Language Specification. (z.d.). Geraadpleegd op 20 juni 2020, van http://www.ecma-international.org/ecma-262/6.0/
+- Hoisting. (2020, 27 maart). Geraadpleegd op 20 juni 2020, van https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
