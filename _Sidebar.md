@@ -11,6 +11,7 @@
 
 ### Front-end
 
+- [A1 Everything Together](https://github.com/ParvinBDJ/Dating-App/wiki/A1)
 - [Progressive Enhancement](https://github.com/ParvinBDJ/Dating-App/wiki/Desk-Research-Progressive-Enhancement)
 - [Hoisting](https://github.com/ParvinBDJ/Dating-App/wiki/Hoisting.md)
 - [Closure](https://github.com/ParvinBDJ/Dating-App/wiki/Closure)
