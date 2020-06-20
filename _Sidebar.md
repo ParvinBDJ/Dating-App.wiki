@@ -13,6 +13,6 @@
 
 - [Progressive Enhancement](https://github.com/ParvinBDJ/Dating-App/wiki/Desk-Research-Progressive-Enhancement)
 - [Hoisting](https://github.com/ParvinBDJ/Dating-App/wiki/Hoisting.md)
-- [Closure]()
+- [Closure](https://github.com/ParvinBDJ/Dating-App/wiki/Closure)
 - [Scope]()
 - [Context]()
