@@ -22,4 +22,4 @@ makeVar();
 In this function you see that the inner function gets the variable from the outer function without doing anything. This concept is called: **Closure**
 
 ### Sources
-- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+- Closures. (2020, 31 mei). Geraadpleegd op 20 juni 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
